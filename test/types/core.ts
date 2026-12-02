@@ -1,8 +1,8 @@
 // The types of paper/core, with its features added through use():
-import { Path, Point, Project, use } from 'paper/core'
-import { boolean } from 'paper/boolean'
-import { offset } from 'paper/offset'
-import { svg } from 'paper/svg'
+import { Path, Point, Project, use } from '@imagem-urbana/paper/core'
+import { boolean } from '@imagem-urbana/paper/boolean'
+import { offset } from '@imagem-urbana/paper/offset'
+import { svg } from '@imagem-urbana/paper/svg'
 
 use(boolean, offset, svg)
 new Project()

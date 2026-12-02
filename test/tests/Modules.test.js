@@ -153,9 +153,9 @@ describe('paper/boolean and paper/offset', () => {
           }
         }
         console.log(JSON.stringify([
-          'paper/core',
-          'paper/dist/paper-full.js',
-          'paper/dist/esm/path/Path.js'
+          '@imagem-urbana/paper/core',
+          '@imagem-urbana/paper/dist/paper-full.js',
+          '@imagem-urbana/paper/dist/esm/path/Path.js'
         ].map(getError)))
       `)
       equals(output, [null, null, 'ERR_PACKAGE_PATH_NOT_EXPORTED'])
