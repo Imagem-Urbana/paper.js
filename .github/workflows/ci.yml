@@ -90,7 +90,7 @@ jobs:
   # branches, as Travis CI used to:
   prebuilt:
     needs: [test, browser]
-    if: github.event_name == 'push' && github.ref == 'refs/heads/develop'
+    if: github.repository == 'paperjs/paper.js' && github.event_name == 'push' && github.ref == 'refs/heads/develop'
     runs-on: ubuntu-latest
     # Pushes in quick succession would otherwise push to the prebuilt branches
     # at the same time:

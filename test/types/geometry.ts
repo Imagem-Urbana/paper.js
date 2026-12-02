@@ -1,11 +1,11 @@
 // The types of paper/boolean, paper/offset and paper/smoothing, on plain
 // paths:
-import { contains, subtract, unite } from 'paper/boolean'
-import type { RegionValues } from 'paper/boolean'
-import { offset, outline } from 'paper/offset'
-import type { ProfileStop } from 'paper/offset'
-import { simplify, smooth } from 'paper/smoothing'
-import type { PathValues } from 'paper/smoothing'
+import { contains, subtract, unite } from '@imagem-urbana/paper/boolean'
+import type { RegionValues } from '@imagem-urbana/paper/boolean'
+import { offset, outline } from '@imagem-urbana/paper/offset'
+import type { ProfileStop } from '@imagem-urbana/paper/offset'
+import { simplify, smooth } from '@imagem-urbana/paper/smoothing'
+import type { PathValues } from '@imagem-urbana/paper/smoothing'
 
 const square = (x: number): RegionValues => ({
   paths: [

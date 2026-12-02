@@ -1,14 +1,18 @@
 {
-  "name": "paper",
+  "name": "@imagem-urbana/paper",
   "version": "0.17.0",
   "description": "The Swiss Army Knife of Vector Graphics Scripting",
   "license": "MIT",
   "homepage": "http://paperjs.org",
   "repository": {
     "type": "git",
-    "url": "https://github.com/paperjs/paper.js"
+    "url": "https://github.com/Imagem-Urbana/paper.js"
   },
-  "bugs": "https://github.com/paperjs/paper.js/issues",
+  "bugs": "https://github.com/Imagem-Urbana/paper.js/issues",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "paperUpstream": "75485f5084d508e221ed41507b03b4edfb3af052",
   "contributors": [
     "Jürg Lehni <juerg@scratchdisk.com> (http://scratchdisk.com)",
     "Jonathan Puckey <jonathan@puckey.studio> (http://studiomoniker.com)"

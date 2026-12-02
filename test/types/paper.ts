@@ -11,8 +11,8 @@ import paper, {
   Project,
   Raster,
   Rectangle
-} from 'paper'
-import type { BlendMode, HitTestOptions, StrokeCap } from 'paper'
+} from '@imagem-urbana/paper'
+import type { BlendMode, HitTestOptions, StrokeCap } from '@imagem-urbana/paper'
 
 new Project(new paper.Size(100, 100))
 // Projects and setup() take a size as an array too:
